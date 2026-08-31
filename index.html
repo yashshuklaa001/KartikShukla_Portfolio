@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Kartik Shukla - Computer Science Engineering student and web developer portfolio." />
+  <title>Kartik Shukla | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="cursor-glow" id="cursorGlow"></div>
+
+  <header class="header">
+    <nav class="nav container">
+      <a class="logo" href="#home">KS<span>.</span></a>
+
+      <button class="menu-btn" id="menuBtn" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <div class="nav-links" id="navLinks">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#experience">Training</a>
+        <a href="#education">Education</a>
+        <a href="#contact" class="nav-cta">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-orb orb-1"></div>
+      <div class="hero-orb orb-2"></div>
+
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <div class="eyebrow"><span class="status-dot"></span> Open to internships & opportunities</div>
+          <p class="hello">Hello, I'm</p>
+          <h1>Kartik <span>Shukla</span></h1>
+          <h2>Computer Science Student & <span id="typedText">Web Developer</span><span class="typing-cursor">|</span></h2>
+          <p class="hero-description">
+            I build responsive, user-focused web experiences and enjoy turning ideas into practical software and hardware solutions.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">View My Work <span>↗</span></a>
+            <a href="mailto:kartikshukla24nov@gmail.com" class="btn btn-secondary">Let's Talk</a>
+          </div>
+
+          <div class="social-row">
+            <a href="https://www.linkedin.com/in/kartik-shukla-537004395" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+            <a href="https://github.com/kartiikk01" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+            <a href="mailto:kartikshukla24nov@gmail.com">Email ↗</a>
+          </div>
+        </div>
+
+        <div class="hero-card-wrap reveal">
+          <div class="profile-card glass">
+            <div class="profile-top">
+              <div class="avatar">KS</div>
+              <div>
+                <h3>Kartik Shukla</h3>
+                <p>B.Tech CSE • LPU</p>
+              </div>
+            </div>
+
+            <div class="code-window">
+              <div class="window-dots"><i></i><i></i><i></i></div>
+              <pre><code><span class="c-purple">const</span> developer = {
+  name: <span class="c-green">"Kartik Shukla"</span>,
+  role: <span class="c-green">"CSE Student"</span>,
+  cgpa: <span class="c-orange">8.27</span>,
+  skills: [
+    <span class="c-green">"React"</span>,
+    <span class="c-green">"Node.js"</span>,
+    <span class="c-green">"MongoDB"</span>,
+    <span class="c-green">"C++"</span>
+  ],
+  mindset: <span class="c-green">"Build. Learn. Improve."</span>
+};</code></pre>
+            </div>
+
+            <div class="mini-stats">
+              <div><strong>2+</strong><span>Featured Projects</span></div>
+              <div><strong>8.27</strong><span>CGPA</span></div>
+              <div><strong>Top 10</strong><span>Hackathon</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <a href="#about" class="scroll-down" aria-label="Scroll to about">⌄</a>
+    </section>
+
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span>01 / ABOUT</span>
+          <h2>Building ideas into <em>real experiences.</em></h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-text reveal">
+            <p>
+              I'm a Computer Science and Engineering student at Lovely Professional University with a strong interest in modern web development, programming, and practical problem-solving.
+            </p>
+            <p>
+              My work spans responsive full-stack web applications and hardware-based solutions such as intelligent gas leak detection. I enjoy learning new technologies, collaborating with teams, and building projects that solve meaningful problems.
+            </p>
+          </div>
+
+          <div class="about-cards reveal">
+            <article class="info-card">
+              <span>Current Focus</span>
+              <h3>Full-Stack Development</h3>
+              <p>React, Node.js, Express, MongoDB and responsive UI development.</p>
+            </article>
+            <article class="info-card">
+              <span>Location</span>
+              <h3>India</h3>
+              <p>Studying at Lovely Professional University, Phagwara, Punjab.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="skills">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span>02 / SKILLS</span>
+          <h2>Technologies I <em>work with.</em></h2>
+        </div>
+
+        <div class="skills-grid">
+          <article class="skill-group reveal">
+            <div class="skill-icon">⌨</div>
+            <h3>Languages</h3>
+            <div class="tags">
+              <span>JavaScript</span><span>C</span><span>C++</span><span>PHP</span><span>Python</span>
+            </div>
+          </article>
+
+          <article class="skill-group reveal">
+            <div class="skill-icon">◫</div>
+            <h3>Web & Frameworks</h3>
+            <div class="tags">
+              <span>HTML</span><span>CSS</span><span>Bootstrap</span><span>React</span><span>Node.js</span><span>Express.js</span><span>Tailwind CSS</span>
+            </div>
+          </article>
+
+          <article class="skill-group reveal">
+            <div class="skill-icon">◉</div>
+            <h3>Database & Tools</h3>
+            <div class="tags">
+              <span>MongoDB</span><span>MySQL</span><span>NoSQL</span><span>Git</span><span>GitHub</span><span>Figma</span>
+            </div>
+          </article>
+
+          <article class="skill-group reveal">
+            <div class="skill-icon">✦</div>
+            <h3>Soft Skills</h3>
+            <div class="tags">
+              <span>Problem Solving</span><span>Team Collaboration</span><span>Time Management</span><span>Adaptability</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span>03 / PROJECTS</span>
+          <h2>Selected <em>projects.</em></h2>
+        </div>
+
+        <div class="projects">
+          <article class="project-card reveal">
+            <div class="project-number">01</div>
+            <div class="project-content">
+              <div class="project-meta">Full-Stack Web Development • Dec 2025</div>
+              <h3>Go Holidays</h3>
+              <p>
+                A responsive travel and tourism website that helps users explore destinations, holiday packages, services, and travel information through a clean and intuitive interface.
+              </p>
+              <div class="project-points">
+                <span>Responsive across desktop, tablet and mobile</span>
+                <span>Structured navigation and interactive UI</span>
+                <span>Modern full-stack architecture</span>
+              </div>
+              <div class="tags project-tags">
+                <span>MongoDB</span><span>Express.js</span><span>React.js</span><span>Node.js</span><span>WebRTC</span><span>Tailwind CSS</span>
+              </div>
+              <a href="https://github.com/kartiikk01" target="_blank" rel="noopener noreferrer" class="project-link">View GitHub ↗</a>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-number">02</div>
+            <div class="project-content">
+              <div class="project-meta">IoT / Embedded Systems • Mar 2026</div>
+              <h3>GasGuard</h3>
+              <p>
+                An Arduino-based intelligent gas leak detection and prevention system designed for real-time monitoring and automatic safety response.
+              </p>
+              <div class="project-points">
+                <span>MQ-135 sensor for gas concentration monitoring</span>
+                <span>Automatic shut-off via MG996R servo motor</span>
+                <span>Instant buzzer alert with threshold detection</span>
+              </div>
+              <div class="tags project-tags">
+                <span>Arduino Uno</span><span>C/C++</span><span>MQ-135</span><span>MG996R Servo</span><span>Arduino IDE</span>
+              </div>
+              <span class="project-link muted">Hardware Prototype</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="experience">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span>04 / TRAINING & IMPACT</span>
+          <h2>Beyond the <em>classroom.</em></h2>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline-item reveal">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <div class="timeline-top">
+                <div>
+                  <span class="timeline-label">Volunteer Experience</span>
+                  <h3>Environmental Awareness Volunteer</h3>
+                </div>
+                <span>School Outreach</span>
+              </div>
+              <p>Delivered environmental awareness sessions for school students covering pollution, waste management, recycling, conservation and sustainable habits.</p>
+              <ul>
+                <li>Conducted interactive sessions promoting practical eco-friendly habits.</li>
+                <li>Collaborated with an NGO team on environmental education and outreach.</li>
+                <li>Encouraged waste segregation, plastic reduction and water conservation.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <div class="timeline-top">
+                <div>
+                  <span class="timeline-label">Achievement</span>
+                  <h3>Top 10 — College Hackathon</h3>
+                </div>
+                <span>50+ Teams</span>
+              </div>
+              <p>Ranked among the top 10 teams in a college hackathon by developing an innovative web solution prototype.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="education">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span>05 / EDUCATION</span>
+          <h2>Academic <em>journey.</em></h2>
+        </div>
+
+        <div class="education-grid">
+          <article class="edu-card featured reveal">
+            <span class="edu-year">Aug 2025 — Present</span>
+            <h3>B.Tech — Computer Science & Engineering</h3>
+            <h4>Lovely Professional University</h4>
+            <p>Phagwara, Punjab</p>
+            <div class="score">CGPA <strong>8.27</strong></div>
+          </article>
+
+          <article class="edu-card reveal">
+            <span class="edu-year">May 2024 — Mar 2025</span>
+            <h3>Higher Secondary Education</h3>
+            <h4>Sacred Hearts Public School</h4>
+            <p>Bareilly, Uttar Pradesh</p>
+            <div class="score">Percentage <strong>78.6%</strong></div>
+          </article>
+
+          <article class="edu-card reveal">
+            <span class="edu-year">Jun 2022 — Mar 2023</span>
+            <h3>Secondary Education</h3>
+            <h4>Sacred Hearts Public School</h4>
+            <p>Bareilly, Uttar Pradesh</p>
+            <div class="score">Percentage <strong>75.2%</strong></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="certificates">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span>06 / CERTIFICATIONS</span>
+          <h2>Continuous <em>learning.</em></h2>
+        </div>
+
+        <div class="cert-grid">
+          <article class="cert-card reveal">
+            <span>Jan 2026</span>
+            <h3>C++ Programming (CS107)</h3>
+            <p>Saylor Academy</p>
+          </article>
+          <article class="cert-card reveal">
+            <span>Jan 2026</span>
+            <h3>Introduction to Python (CS105)</h3>
+            <p>Saylor Academy</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div class="container">
+        <div class="contact-card reveal">
+          <span class="contact-kicker">LET'S BUILD SOMETHING</span>
+          <h2>Have an opportunity or idea?</h2>
+          <p>I'm open to internships, collaborative projects, and opportunities where I can learn, contribute, and build useful products.</p>
+          <a href="mailto:kartikshukla24nov@gmail.com" class="email-link">kartikshukla24nov@gmail.com ↗</a>
+
+          <div class="contact-links">
+            <a href="tel:+917895733884">+91 78957 33884</a>
+            <a href="https://www.linkedin.com/in/kartik-shukla-537004395" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            <a href="https://github.com/kartiikk01" target="_blank" rel="noopener noreferrer">GitHub</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Kartik Shukla</p>
+      <p>Designed & built with HTML, CSS and JavaScript.</p>
+      <a href="#home">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
